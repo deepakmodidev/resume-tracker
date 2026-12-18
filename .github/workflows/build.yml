@@ -2,7 +2,7 @@ name: Auto Build Resume PDF
 
 on:
   push:
-    branches: [master]
+    branches: [main]
     paths:
       - 'public/resume.tex'
 
