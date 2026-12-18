@@ -21,10 +21,10 @@
 
 \pagenumbering{gobble}
 \setlength{\parindent}{0pt}
-\renewcommand{\baselinestretch}{1.1}
+\renewcommand{\baselinestretch}{1.08}
 
 \usepackage{titlesec}
-\titlespacing*{\section}{0pt}{10pt}{6pt}
+\titlespacing*{\section}{0pt}{8pt}{5pt}
 \titleformat{\section}{\bfseries\large}{}{0em}{}[\titlerule]
 
 \begin{document}
@@ -43,33 +43,44 @@
 \end{center}
 
 %==========================
-% SUMMARY
-%==========================
-\section*{SUMMARY}
-Computer Science graduate with 3 software internships, building production-grade web apps using React, Next.js, Node.js, TypeScript, and AI integrations. Delivered 10+ freelance projects and shipped products serving 5,000+ monthly users.
-
-%==========================
-% TECHNICAL SKILLS
-%==========================
-\section*{TECHNICAL SKILLS}
-\textbf{Programming Languages:} JavaScript (ES6+), TypeScript, Java, Python\\
-\textbf{Frontend Web Development:} HTML5, CSS3, React.js, Next.js, Vue.js, Nuxt.js, Tailwind CSS\\
-\textbf{Backend \& Databases:} Node.js, Express.js, REST APIs, GraphQL, MongoDB, PostgreSQL, Firebase, Supabase\\
-\textbf{Tools \& Platforms:} Git, GitHub, VS Code, NPM, Docker, Postman, LiveKit, Vercel, Netlify, AWS\\
-\textbf{Generative AI \& Automation:} LLMs, NLP, RAG, LangChain, n8n, Vector Databases, AI Agents, Gemini API\\
-\textbf{Other Skills:} System Design, CI/CD (GitHub Actions), Published npm package (create-neo-portfolio)
-
-%==========================
 % EXPERIENCE
 %==========================
 \section*{EXPERIENCE}
 
+\textbf{Software Engineer (AI Training \& Evaluation)} \hfill \textit{Aug 2026 -- Present}\\
+\textit{DataCurve AI (Shipd), Freelance (Remote)} \hfill \href{https://datacurve.ai}{\texttt{datacurve.ai}}
+\begin{itemize}
+    \item Develop real-world software engineering tasks across open-source repositories to train and evaluate AI coding agents.
+    \item Design reproducible Docker environments, reference solutions, and hidden regression tests for complex bugs and features.
+    \item Evaluate agent trajectories, solution correctness, test coverage, and instruction adherence across diverse codebases.
+\end{itemize}
+
+\vspace{2pt}
+
+\textbf{Engineering Intern} \hfill \textit{Jun 2026 -- Jul 2026}\\
+\textit{GrowthX, Bengaluru (On-site)} \hfill \href{https://growthx.club}{\texttt{growthx.club}}
+\begin{itemize}
+    \item Developed backend services and integrations for automated AI voice calls to remind users about upcoming events.
+    \item Built a post-event social sharing system to enable members to share their event experiences across social platforms.
+    \item Migrated event-chat functionality from WebSockets to Convex, simplifying real-time data synchronization.
+\end{itemize}
+
+\vspace{2pt}
+
+\textbf{Technology Intern} \hfill \textit{Jan 2026 -- Jun 2026}\\
+\textit{Deloitte South Asia LLP} \hfill \href{https://www.deloitte.com}{\texttt{deloitte.com}}
+\begin{itemize}
+    \item Developed and tested Apex classes, triggers, and Salesforce CRM features for enterprise business applications.
+    \item Worked with the Sales \& Service team on Salesforce development tools and enterprise application workflows.
+\end{itemize}
+
+\vspace{2pt}
+
 \textbf{Full Stack Developer Intern} \hfill \textit{Dec 2025 -- May 2026}\\
 \textit{TidyHire (Param AI), Hyderabad (Remote)} \hfill \href{https://tidyhire.app}{\texttt{tidyhire.app}}
 \begin{itemize}
-    \item Developed key modules for Charlie (AI Interviewer) and Ria (Outbound Call Agent) using Node.js \& Express.js.
-    \item Built high-performance responsive layouts for the recruitment dashboard using Nuxt.js and Tailwind CSS.
-    \item Implemented high-performance data grids and interactive charts for visualizing core recruitment and candidate metrics.
+    \item Developed modules for Charlie (AI Interviewer) and Ria (Outbound Call Agent) using Node.js and Express.js.
+    \item Built responsive recruitment dashboards, data grids, and interactive charts using Nuxt.js and Tailwind CSS.
 \end{itemize}
 
 \vspace{2pt}
@@ -77,19 +88,8 @@ Computer Science graduate with 3 software internships, building production-grade
 \textbf{Frontend Developer Intern} \hfill \textit{Sept 2025 -- Nov 2025}\\
 \textit{Cekura AI (YC F24), San Francisco, CA (Remote)} \hfill \href{https://www.cekura.ai}{\texttt{cekura.ai}}
 \begin{itemize}
-    \item Contributed to a YC-backed startup building the reliability layer for conversational AI agents used across enterprise teams.
-    \item Developed intuitive dashboards for automated testing, monitoring, and observability of voice and chat AI systems.
-    \item Built interactive front-end layouts using TypeScript, Next.js, Tailwind CSS, and shadcn UI.
-\end{itemize}
-
-\vspace{2pt}
-
-\textbf{Software Development Intern} \hfill \textit{July 2025 -- Sept 2025}\\
-\textit{Nile Wellness \& Medicare Pvt Ltd, Gurugram (Remote)} \hfill \href{https://www.nilewellness.com}{\texttt{nilewellness.com}}
-\begin{itemize}
-    \item Developed multi-tenant treatment and lead-generation pages for five major Indian hospitals serving international patients.
-    \item Converted 50+ Figma designs into responsive, high-performance React components aligned with brand requirements.
-    \item Integrated OneSignal notifications, Google Ads tracking, and multi-language support using Next.js and Radix UI.
+    \item Developed dashboards for automated testing, monitoring, and observability of conversational voice and chat AI agents.
+    \item Built interactive frontend modules using Next.js, TypeScript, Tailwind CSS, and shadcn/ui at a YC-backed AI startup.
 \end{itemize}
 
 %==========================
@@ -99,37 +99,44 @@ Computer Science graduate with 3 software internships, building production-grade
 
 \textbf{ResumeGPT} \hfill \href{https://tryresumegpt.vercel.app}{\texttt{tryresumegpt.vercel.app}}
 \begin{itemize}
-    \item Built an AI-powered resume platform with chat-based resume building, live editing, 10+ templates, and PDF export.
-    \item Implemented ATS analysis \& a local RAG pipeline using in-browser BGE embeddings (Web Worker) and pgvector search.
-    \item Integrated Google OAuth (NextAuth), Groq (Llama 3.3) as LLM, and LiveKit + Sarvam for real-time AI voice interviews.
+    \item Built an AI-powered resume platform with conversational resume building, live editing, 10+ templates, and PDF export.
+    \item Implemented ATS analysis using in-browser BGE embeddings and pgvector RAG, with real-time AI voice interviews via LiveKit and Sarvam.
 \end{itemize}
 
 \vspace{2pt}
 
 \textbf{NotesNeo} \hfill \href{https://notesneo.vercel.app}{\texttt{notesneo.vercel.app}}
 \begin{itemize}
-    \item Launched a study notes platform with 5K+ monthly visitors, 40K+ impressions, and 45\%+ CTR via organic SEO.
-    \item Engineered PWA-ready app with personalized dashboards, favorites, localStorage persistence, and mobile-first UI.
-    \item Built with Next.js 16, TypeScript, Tailwind CSS 4, Radix UI, and a live AI chatbot; scaled to 20K+ page views/month.
+    \item Founded an educational platform serving 5K+ monthly visitors, 20K+ monthly page views, and 40K+ search impressions.
+    \item Built a PWA-ready platform with personalized dashboards, study resources, and an AI chatbot using Next.js, TypeScript, and Tailwind CSS.
+\end{itemize}
+
+%==========================
+% OPEN SOURCE
+%==========================
+\section*{OPEN SOURCE}
+
+\textbf{S2 Streamstore} \hfill \href{https://github.com/s2-streamstore/s2}{\texttt{github.com/s2-streamstore/s2}}
+\begin{itemize}
+    \item Fixed timestamp-based stream read validation in Rust, ensuring consistent HTTP error handling with regression tests (\href{https://github.com/s2-streamstore/s2/pull/762}{PR \#762}).
 \end{itemize}
 
 \vspace{2pt}
 
-\textbf{MenuViz} \hfill \href{https://menuviz.vercel.app}{\texttt{menuviz.vercel.app}}
+\textbf{Agent Orchestrator} \hfill \href{https://github.com/OrchestratorInc/agent-orchestrator}{\texttt{github.com/OrchestratorInc/agent-orchestrator}}
 \begin{itemize}
-    \item Built an AI-powered creative studio for restaurants to generate food images, menus, posters, logos, and branding assets.
-    \item Implemented AI prompt enhancement, image gallery with filtering, generation history, user settings, and data persistence.
-    \item Developed with Next.js 16, TypeScript, Tailwind CSS 4, shadcn/ui, Supabase, Gemini-3-Pro API and Vercel AI SDK.
+    \item Shipped four merged PRs improving Electron desktop architecture, Windows installer reliability, and CI/CD release validation (\href{https://github.com/OrchestratorInc/agent-orchestrator/pull/2566}{\#2566}, \href{https://github.com/OrchestratorInc/agent-orchestrator/pull/2467}{\#2467}, \href{https://github.com/OrchestratorInc/agent-orchestrator/pull/2463}{\#2463}, \href{https://github.com/OrchestratorInc/agent-orchestrator/pull/2558}{\#2558}).
 \end{itemize}
 
-\vspace{2pt}
+%==========================
+% TECHNICAL SKILLS
+%==========================
+\section*{TECHNICAL SKILLS}
 
-\textbf{Svaasthi} \hfill \href{https://svaasthi.vercel.app}{\texttt{svaasthi.vercel.app}}
-\begin{itemize}
-    \item Built an AI medicine-reminder app that places automated voice calls to elderly parents at each scheduled dose time.
-    \item Engineered an end-to-end pipeline: a daily cron triggers Ringg AI calls, classifies intake, and reconciles missed doses.
-    \item Sent real-time Web Push alerts to caregivers using Next.js 16, Neon Postgres, Better Auth, and Vercel cron jobs.
-\end{itemize}
+\textbf{Languages:} JavaScript, TypeScript, Java, Python\\
+\textbf{Frontend:} React.js, Next.js, Vue.js, Tailwind CSS, Electron\\
+\textbf{Backend \& Databases:} Node.js, Express.js, REST APIs, PostgreSQL, MongoDB, Convex, Supabase\\
+\textbf{AI \& Tools:} LLMs, RAG, AI Agents, LangChain, LiveKit, pgvector, Docker, Git, GitHub Actions
 
 %==========================
 % EDUCATION
